@@ -1,0 +1,51 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "cpu_physical_cores": 4,
+  "cpu_logical_cores": 8,
+  "cpu_freq_max_mhz": 1498.0,
+  "ram_total_gb": 15.74,
+  "ram_available_gb_at_start": 3.79,
+  "python": "3.13.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "shap": "0.54.1",
+    "psutil": "7.2.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0",
+    "pytest": "9.2.0",
+    "python-docx": "1.2.0"
+  },
+  "cpu_name": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "on_ac_power": true,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "version": "0.3.34.237.2",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 8,
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "version": "0.3.31.dev",
+      "architecture": "SkylakeX"
+    }
+  ]
+}

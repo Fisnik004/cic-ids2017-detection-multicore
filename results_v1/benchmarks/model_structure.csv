@@ -1,0 +1,5 @@
+model,trees,nodes_total,parameters,in_memory_mb,max_depth_mean
+logreg,0,0,621.0,0.002368927001953125,
+dtree,1,1513,,0.19623565673828125,30.0
+rf,100,257998,,33.46226501464844,35.28
+hgb,1728,85504,,4.56640625,

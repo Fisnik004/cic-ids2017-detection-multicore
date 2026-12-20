@@ -1,0 +1,10 @@
+{
+ "n": 5073,
+ "top_src": "192.168.10.8",
+ "top_src_n": 5070,
+ "top_src_dsts": 8,
+ "top_day": "Thursday",
+ "t0": "14:43",
+ "t1": "15:56",
+ "infiltration_victim": "192.168.10.8"
+}

@@ -1,0 +1,5 @@
+.\scripts\03_explain.py:43: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho = np.abs(spearmanr(sub[features].to_numpy(), nan_policy="omit").statistic)
+14:36:47 INFO explain: binary RF SHAP: 75.6 ms/flow
+14:39:54 INFO explain: stability {'seeds': [42, 43, 44, 45, 46], 'top10_common_to_all_seeds': 9, 'min_pairwise_spearman': 0.9760494463044037, 'top5_identical_order': False} | rf vs hgb {'spearman_grouped': 0.8185387986549661, 'top10_overlap': 6}
+14:44:01 INFO explain: done: {'n_explained': 1624, 'n_groups': 36, 'local_alert': {'family': 'Bot', 'p_attack': 0.924035370502873, 'base_value': 0.500049099466583, 'sum_shap': 0.4239862710332515, 'check_base_plus_sum': 0.9240353704998345}}

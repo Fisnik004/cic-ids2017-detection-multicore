@@ -1,0 +1,10 @@
+family,train,train_sample,test
+Benign,1303552,325888,558666
+DoS,135499,33875,58071
+DDoS,89608,22402,38403
+BruteForce,6405,6405,2745
+WebAttack,1500,1500,643
+PortScan,1295,1295,555
+Bot,978,978,419
+Infiltration,25,25,11
+Heartbleed,8,8,3

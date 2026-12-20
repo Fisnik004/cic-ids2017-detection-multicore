@@ -1,0 +1,9 @@
+,shap,representative_value
+Fwd Packet Length Max (+2),0.08005326039415489,0.0
+Fwd Packet Length Mean (+1),0.0663184773011095,0.0
+Fwd Header Length (+2),0.06507166289241634,92.0
+Average Packet Size (+4),0.05284003834812226,3.0
+Fwd IAT Max (+2),0.04328438747706352,514147.0
+Flow IAT Max (+4),0.020156742825104358,513494.0
+Init_Win_bytes_backward,-0.019379647281168796,0.0
+Bwd Packet Length Std,-0.018653086247348794,0.0

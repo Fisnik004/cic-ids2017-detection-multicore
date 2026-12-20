@@ -1,0 +1,20 @@
+{
+  "binary": {
+    "n_samples": 1624,
+    "seconds": 193.15350460004993,
+    "ms_per_sample": 118.93688706899626,
+    "effective_parallelism": 0.989740649002703,
+    "rss_peak_mb": 723.19140625,
+    "spearman_shap_vs_impurity": 0.9221284879948085,
+    "top20_overlap": 15
+  },
+  "multiclass": {
+    "n_samples": 1624,
+    "seconds": 227.9744353001006,
+    "ms_per_sample": 140.37834685966786,
+    "effective_parallelism": 0.9877752288477788,
+    "rss_peak_mb": 781.52734375,
+    "spearman_shap_vs_impurity": 0.9403366797724928,
+    "top20_overlap": 18
+  }
+}

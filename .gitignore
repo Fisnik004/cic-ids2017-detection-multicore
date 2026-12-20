@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Large or regenerable artefacts
+data/raw/*.zip
+data/raw/MachineLearningCVE/
+data/interim/
+data/processed/
+models/
+~$*.docx
+# Tectonic LaTeX engine (download: see README) and its package cache
+tools/tectonic/
+# LaTeX build by-products (main.tex, references.bib and figures/ are the source)
+report/latex/main.log
+report/latex/main.blg
+report/latex/main.pdf
+models_v1/
+data/processed_v1/
+data/raw/GeneratedLabelledFlows/
+# Reviewer correspondence (private): annotated PDF, extracted comments, response letter
+feedback/
+PhD_Research_Report_IEEE.pdf
+Response Letter.docx
+report/response_letter.md
+# Session/editor files
+.claude/
+*.log
+src/*.egg-info/
+# Manuscript and its sources (not published until the paper is)
+report/
+PhD_Research_Report*.pdf
+PhD_Research_Report*.docx

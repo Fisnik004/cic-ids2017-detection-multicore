@@ -1,0 +1,313 @@
+{
+  "machinelearningcsv_md5_ok": true,
+  "generatedlabelledflows_md5_ok": true,
+  "ingest": {
+    "files": [
+      {
+        "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+        "rows_in": 225745,
+        "rows_nan_or_inf": 34,
+        "rows_out": 225711
+      },
+      {
+        "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+        "rows_in": 286467,
+        "rows_nan_or_inf": 371,
+        "rows_out": 286096
+      },
+      {
+        "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+        "rows_in": 191033,
+        "rows_nan_or_inf": 122,
+        "rows_out": 190911
+      },
+      {
+        "file": "Monday-WorkingHours.pcap_ISCX.csv",
+        "rows_in": 529918,
+        "rows_nan_or_inf": 437,
+        "rows_out": 529481
+      },
+      {
+        "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+        "rows_in": 288602,
+        "rows_nan_or_inf": 207,
+        "rows_out": 288395
+      },
+      {
+        "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+        "rows_in": 170366,
+        "rows_nan_or_inf": 135,
+        "rows_out": 170231
+      },
+      {
+        "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+        "rows_in": 445909,
+        "rows_nan_or_inf": 264,
+        "rows_out": 445645
+      },
+      {
+        "file": "Wednesday-workingHours.pcap_ISCX.csv",
+        "rows_in": 692703,
+        "rows_nan_or_inf": 1297,
+        "rows_out": 691406
+      }
+    ],
+    "seconds": 66.30365110002458,
+    "wall_s": 65.96308670006692,
+    "cpu_user_s": 46.828125,
+    "cpu_system_s": 20.265625,
+    "cpu_util_mean_pct": 28.641818181818184,
+    "cpu_util_max_pct": 78.4,
+    "busy_cores_mean": 2.286204545454545,
+    "rss_start_mb": 153.0390625,
+    "rss_peak_mb": 2373.66015625,
+    "rss_delta_peak_mb": 2220.62109375,
+    "freq_mean_mhz": 1295.9545454545455,
+    "freq_eff_mean_mhz": 2777.460832381876,
+    "page_faults": 15658048,
+    "samples": 440,
+    "cpu_total_s": 67.09375,
+    "effective_parallelism": 1.0171408488670972
+  },
+  "rows_raw": 2830743,
+  "rows_after_validity_filter": 2827876,
+  "label_counts_raw": {
+    "BENIGN": 2273097,
+    "Bot": 1966,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "DoS Hulk": 231073,
+    "DoS Slowhttptest": 5499,
+    "DoS slowloris": 5796,
+    "FTP-Patator": 7938,
+    "Heartbleed": 11,
+    "Infiltration": 36,
+    "PortScan": 158930,
+    "SSH-Patator": 5897,
+    "Web Attack - Brute Force": 1507,
+    "Web Attack - Sql Injection": 21,
+    "Web Attack - XSS": 652
+  },
+  "family_counts_raw": {
+    "Benign": 2273097,
+    "Bot": 1966,
+    "BruteForce": 13835,
+    "DDoS": 128027,
+    "DoS": 252661,
+    "Heartbleed": 11,
+    "Infiltration": 36,
+    "PortScan": 158930,
+    "WebAttack": 2180
+  },
+  "timestamp_range_per_day": {
+    "Friday": [
+      "2017-07-07 08:59:00",
+      "2017-07-07 17:02:00"
+    ],
+    "Monday": [
+      "2017-07-03 08:55:58",
+      "2017-07-03 17:01:34"
+    ],
+    "Thursday": [
+      "2017-07-06 08:59:00",
+      "2017-07-06 17:04:00"
+    ],
+    "Tuesday": [
+      "2017-07-04 08:53:00",
+      "2017-07-04 17:00:00"
+    ],
+    "Wednesday": [
+      "2017-07-05 08:42:00",
+      "2017-07-05 17:10:00"
+    ]
+  },
+  "deduplication": {
+    "exact_duplicates_removed": 594712,
+    "conflicting_label_rows_removed": 540,
+    "rows_out": 2232624,
+    "family_counts": {
+      "Benign": 1896402,
+      "DoS": 193609,
+      "DDoS": 128011,
+      "BruteForce": 9150,
+      "WebAttack": 2143,
+      "PortScan": 1850,
+      "Bot": 1412,
+      "Infiltration": 36,
+      "Heartbleed": 11
+    }
+  },
+  "deduplication_variants": {
+    "float32": {
+      "exact_duplicates_removed": 628872,
+      "conflicting_label_rows_removed": 618,
+      "rows_out": 2198386,
+      "family_counts": {
+        "Benign": 1862218,
+        "DoS": 193570,
+        "DDoS": 128011,
+        "BruteForce": 9150,
+        "WebAttack": 2143,
+        "PortScan": 1850,
+        "Bot": 1397,
+        "Infiltration": 36,
+        "Heartbleed": 11
+      }
+    },
+    "with_destination_port": {
+      "exact_duplicates_removed": 307078,
+      "conflicting_label_rows_removed": 1394,
+      "rows_out": 2519404,
+      "family_counts": {
+        "Benign": 2094360,
+        "DoS": 193615,
+        "DDoS": 128011,
+        "PortScan": 90130,
+        "BruteForce": 9150,
+        "WebAttack": 2143,
+        "Bot": 1948,
+        "Infiltration": 36,
+        "Heartbleed": 11
+      }
+    },
+    "rows_merged_by_float32_only": 34238
+  },
+  "label_counts_clean": {
+    "BENIGN": 1896402,
+    "DoS Hulk": 172712,
+    "DDoS": 128011,
+    "DoS GoldenEye": 10286,
+    "FTP-Patator": 5931,
+    "DoS slowloris": 5383,
+    "DoS Slowhttptest": 5228,
+    "SSH-Patator": 3219,
+    "PortScan": 1850,
+    "Web Attack - Brute Force": 1470,
+    "Bot": 1412,
+    "Web Attack - XSS": 652,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "family_counts_clean": {
+    "Benign": 1896402,
+    "DoS": 193609,
+    "DDoS": 128011,
+    "BruteForce": 9150,
+    "WebAttack": 2143,
+    "PortScan": 1850,
+    "Bot": 1412,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "hosts_per_family": {
+    "Bot": {
+      "src_ips": 8,
+      "dst_ips": 8,
+      "top_pair_share": 0.2556657223796034
+    },
+    "BruteForce": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    },
+    "DDoS": {
+      "src_ips": 2,
+      "dst_ips": 2,
+      "top_pair_share": 0.9999765645139871
+    },
+    "DoS": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    },
+    "Heartbleed": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    },
+    "Infiltration": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    },
+    "PortScan": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    },
+    "WebAttack": {
+      "src_ips": 1,
+      "dst_ips": 1,
+      "top_pair_share": 1.0
+    }
+  },
+  "constant_features_dropped": [
+    "Bwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bulk Rate",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk"
+  ],
+  "constant_features_random_vs_temporal_equal": true,
+  "n_features": 68,
+  "temporal_split_times": {
+    "Benign": {
+      "train_last": "2017-07-07 15:10:00",
+      "test_first": "2017-07-03 14:02:54",
+      "test_last": "2017-07-07 17:02:00"
+    },
+    "Bot": {
+      "train_last": "2017-07-07 11:18:00",
+      "test_first": "2017-07-07 11:18:00",
+      "test_last": "2017-07-07 12:59:00"
+    },
+    "BruteForce": {
+      "train_last": "2017-07-04 14:51:00",
+      "test_first": "2017-07-04 10:01:00",
+      "test_last": "2017-07-04 15:11:00"
+    },
+    "DDoS": {
+      "train_last": "2017-07-07 16:10:00",
+      "test_first": "2017-07-07 16:10:00",
+      "test_last": "2017-07-07 16:16:00"
+    },
+    "DoS": {
+      "train_last": "2017-07-05 11:17:00",
+      "test_first": "2017-07-05 10:03:00",
+      "test_last": "2017-07-05 14:24:00"
+    },
+    "Heartbleed": {
+      "train_last": "2017-07-05 15:26:00",
+      "test_first": "2017-07-05 15:28:00",
+      "test_last": "2017-07-05 15:32:00"
+    },
+    "Infiltration": {
+      "train_last": "2017-07-06 15:19:00",
+      "test_first": "2017-07-06 15:21:00",
+      "test_last": "2017-07-06 15:45:00"
+    },
+    "PortScan": {
+      "train_last": "2017-07-07 14:55:00",
+      "test_first": "2017-07-07 14:55:00",
+      "test_last": "2017-07-07 15:23:00"
+    },
+    "WebAttack": {
+      "train_last": "2017-07-06 10:41:00",
+      "test_first": "2017-07-06 09:48:00",
+      "test_last": "2017-07-06 10:42:00"
+    }
+  },
+  "rows_clean": 2232624,
+  "rows_train": 1562836,
+  "rows_test": 669788,
+  "rows_train_sample": 398375,
+  "rows_train_temporal": 1562836,
+  "rows_test_temporal": 669788,
+  "rows_train_sample_temporal": 398375,
+  "attack_share_test": 0.1505954122797064,
+  "attack_share_test_temporal": 0.1505954122797064
+}

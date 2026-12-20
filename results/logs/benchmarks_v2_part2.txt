@@ -1,0 +1,12 @@
+15:48:39 INFO benchmarks: scaling default rf on 100003 rows
+15:57:44 INFO benchmarks: scaling default hgb on 100003 rows
+16:09:57 INFO benchmarks: scaling cache_resident rf on 8009 rows
+16:10:48 INFO benchmarks: scaling cache_resident hgb on 8009 rows
+16:13:21 INFO benchmarks: turbo off: max processor state 99
+16:13:21 INFO benchmarks: scaling turbo_off rf on 100003 rows
+16:27:55 INFO benchmarks: scaling turbo_off hgb on 100003 rows
+16:51:09 INFO benchmarks: restored max processor state 100
+16:51:09 INFO benchmarks: OMP child default
+17:00:54 INFO benchmarks: OMP child passive
+17:11:40 INFO benchmarks: Forest-size inference benchmark
+17:12:05 INFO benchmarks: Batch-size inference benchmark

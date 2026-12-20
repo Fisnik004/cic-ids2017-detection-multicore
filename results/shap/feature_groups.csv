@@ -1,0 +1,69 @@
+feature,group_id,group,mean_abs_shap_feature
+RST Flag Count,1,RST Flag Count (+1),0.0
+ECE Flag Count,1,RST Flag Count (+1),0.0
+Fwd PSH Flags,2,Fwd PSH Flags (+1),0.0008713879207005112
+SYN Flag Count,2,Fwd PSH Flags (+1),0.00029681067888804615
+ACK Flag Count,3,ACK Flag Count,0.003160173843513915
+URG Flag Count,4,URG Flag Count,0.001310612026640686
+Bwd IAT Mean,5,Bwd IAT Mean (+2),0.0030536826139521338
+Bwd IAT Max,5,Bwd IAT Mean (+2),0.0024475735355549205
+Bwd IAT Total,5,Bwd IAT Mean (+2),0.002177034981807437
+Total Backward Packets,6,Total Backward Packets (+2),0.006587998847855508
+Bwd Header Length,6,Total Backward Packets (+2),0.006447421445756531
+Subflow Bwd Packets,6,Total Backward Packets (+2),0.005509270090639042
+Bwd IAT Min,7,Bwd IAT Min,0.0026453731056724915
+Avg Bwd Segment Size,8,Avg Bwd Segment Size (+4),0.034575391987278166
+Bwd Packet Length Mean,8,Avg Bwd Segment Size (+4),0.03007177109623666
+Subflow Bwd Bytes,8,Avg Bwd Segment Size (+4),0.02263510943963017
+Total Length of Bwd Packets,8,Avg Bwd Segment Size (+4),0.0154577488452919
+Bwd Packet Length Max,8,Avg Bwd Segment Size (+4),0.008911839932420437
+Average Packet Size,9,Average Packet Size (+4),0.033233560093426776
+Packet Length Variance,9,Average Packet Size (+4),0.024809559614066924
+Packet Length Std,9,Average Packet Size (+4),0.023112405992858513
+Packet Length Mean,9,Average Packet Size (+4),0.02220767662048417
+Max Packet Length,9,Average Packet Size (+4),0.014398325569378144
+Fwd Packet Length Mean,10,Fwd Packet Length Mean (+1),0.012442098514597448
+Avg Fwd Segment Size,10,Fwd Packet Length Mean (+1),0.009122120482162448
+Fwd Packet Length Max,11,Fwd Packet Length Max (+2),0.013487815968767775
+Subflow Fwd Bytes,11,Fwd Packet Length Max (+2),0.006497999421325112
+Total Length of Fwd Packets,11,Fwd Packet Length Max (+2),0.006025914416083165
+Min Packet Length,12,Min Packet Length (+1),0.006377259245699626
+Fwd Packet Length Min,12,Min Packet Length (+1),0.0018314691231338415
+Bwd Packet Length Min,13,Bwd Packet Length Min,0.012219850304176456
+Init_Win_bytes_forward,14,Init_Win_bytes_forward,0.008338171776099761
+Init_Win_bytes_backward,15,Init_Win_bytes_backward,0.027865693854624965
+Bwd Packet Length Std,16,Bwd Packet Length Std,0.04587957603906498
+Bwd IAT Std,17,Bwd IAT Std,0.00497864878784485
+Fwd Packet Length Std,18,Fwd Packet Length Std,0.005993872954545618
+PSH Flag Count,19,PSH Flag Count,0.003995777146541136
+Fwd IAT Max,20,Fwd IAT Max (+2),0.014284457394797471
+Fwd IAT Total,20,Fwd IAT Max (+2),0.005376920630848897
+Fwd IAT Mean,20,Fwd IAT Max (+2),0.005332444950373825
+Flow IAT Std,21,Flow IAT Std,0.00536444547290175
+Fwd Header Length,22,Fwd Header Length (+2),0.01419596805724338
+Total Fwd Packets,22,Fwd Header Length (+2),0.0061023146012296305
+Subflow Fwd Packets,22,Fwd Header Length (+2),0.005005840671790896
+Fwd IAT Std,23,Fwd IAT Std,0.009779438445234953
+act_data_pkt_fwd,24,act_data_pkt_fwd,0.003346646203497778
+Active Max,25,Active Max (+5),0.0016704787831898107
+Idle Min,25,Active Max (+5),0.0015620157857897604
+Active Min,25,Active Max (+5),0.0013862256360534725
+Idle Mean,25,Active Max (+5),0.0011725736617189222
+Active Mean,25,Active Max (+5),0.001073215355111975
+Idle Max,25,Active Max (+5),0.0010332734879653044
+Active Std,26,Active Std (+1),0.0007082735659259313
+Idle Std,26,Active Std (+1),0.00033619918842314587
+Flow IAT Min,27,Flow IAT Min,0.0025473342878202707
+FIN Flag Count,28,FIN Flag Count,0.0006329404511421871
+min_seg_size_forward,29,min_seg_size_forward,0.004497373526889301
+Flow IAT Max,30,Flow IAT Max (+4),0.005108899321166583
+Flow IAT Mean,30,Flow IAT Max (+4),0.0034229095214999092
+Flow Duration,30,Flow IAT Max (+4),0.0031336825705505114
+Flow Packets/s,30,Flow IAT Max (+4),0.0030769647573524904
+Fwd Packets/s,30,Flow IAT Max (+4),0.0028948857066477874
+Bwd Packets/s,31,Bwd Packets/s,0.0037082817334932357
+Flow Bytes/s,32,Flow Bytes/s,0.0038393433951295778
+Fwd IAT Min,33,Fwd IAT Min,0.006782293771811991
+Down/Up Ratio,34,Down/Up Ratio,0.0007678723027150218
+Fwd URG Flags,35,Fwd URG Flags,0.0
+CWE Flag Count,36,CWE Flag Count,0.0

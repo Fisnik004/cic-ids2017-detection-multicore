@@ -1,0 +1,25 @@
+12:47:42 INFO prepare_data: MD5 machinelearningcsv: OK
+12:47:42 INFO prepare_data: MD5 generatedlabelledflows: OK
+12:47:48 INFO prepare_data: Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 225711 rows kept, 34 with NaN/inf removed
+12:47:54 INFO prepare_data: Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 286096 rows kept, 371 with NaN/inf removed
+12:47:58 INFO prepare_data: Friday-WorkingHours-Morning.pcap_ISCX.csv: 190911 rows kept, 122 with NaN/inf removed
+12:48:10 INFO prepare_data: Monday-WorkingHours.pcap_ISCX.csv: 529481 rows kept, 437 with NaN/inf removed
+12:48:17 INFO prepare_data: Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv: 288395 rows kept, 207 with NaN/inf removed
+12:48:21 INFO prepare_data: Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv: 170231 rows kept, 135 with NaN/inf removed
+12:48:31 INFO prepare_data: Tuesday-WorkingHours.pcap_ISCX.csv: 445645 rows kept, 264 with NaN/inf removed
+12:48:47 INFO prepare_data: Wednesday-workingHours.pcap_ISCX.csv: 691406 rows kept, 1297 with NaN/inf removed
+12:48:55 INFO prepare_data: Dedup float64 2232624 | float32 2198386 | with port 2519404
+12:49:38 INFO prepare_data: clean 2232624 | random train 1562836 test 669788 | temporal train 1562836 test 669788
+                  raw  ...  test_temporal
+family                 ...               
+Benign        2273097  ...         568921
+DoS            252661  ...          58083
+DDoS           128027  ...          38403
+BruteForce      13835  ...           2745
+WebAttack        2180  ...            643
+PortScan       158930  ...            555
+Bot              1966  ...            424
+Infiltration       36  ...             11
+Heartbleed         11  ...              3
+
+[9 rows x 10 columns]

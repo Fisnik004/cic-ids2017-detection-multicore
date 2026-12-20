@@ -1,0 +1,152 @@
+{
+  "zip_md5_expected": "4f83860afbf29cac8163854095bf6cf7",
+  "zip_md5_actual": "4f83860afbf29cac8163854095bf6cf7",
+  "zip_md5_ok": true,
+  "ingest": {
+    "files": [
+      {
+        "rows_in": 225745,
+        "rows_nan_or_inf": 34,
+        "rows_out": 225711,
+        "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 286467,
+        "rows_nan_or_inf": 371,
+        "rows_out": 286096,
+        "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 191033,
+        "rows_nan_or_inf": 122,
+        "rows_out": 190911,
+        "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 529918,
+        "rows_nan_or_inf": 437,
+        "rows_out": 529481,
+        "file": "Monday-WorkingHours.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 288602,
+        "rows_nan_or_inf": 207,
+        "rows_out": 288395,
+        "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 170366,
+        "rows_nan_or_inf": 135,
+        "rows_out": 170231,
+        "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 445909,
+        "rows_nan_or_inf": 264,
+        "rows_out": 445645,
+        "file": "Tuesday-WorkingHours.pcap_ISCX.csv"
+      },
+      {
+        "rows_in": 692703,
+        "rows_nan_or_inf": 1297,
+        "rows_out": 691406,
+        "file": "Wednesday-workingHours.pcap_ISCX.csv"
+      }
+    ],
+    "seconds": 21.157794600119814,
+    "wall_s": 21.121947799809277,
+    "cpu_user_s": 15.8125,
+    "cpu_system_s": 6.359375,
+    "cpu_util_mean_pct": 31.79933774834437,
+    "cpu_util_max_pct": 86.3,
+    "busy_cores_mean": 2.537483443708609,
+    "rss_start_mb": 152.765625,
+    "rss_peak_mb": 1921.35546875,
+    "rss_delta_peak_mb": 1768.58984375,
+    "freq_mean_mhz": 1298.0,
+    "samples": 151,
+    "cpu_total_s": 22.171875,
+    "effective_parallelism": 1.0497078778028324
+  },
+  "rows_raw": 2830743,
+  "label_counts_raw": {
+    "BENIGN": 2273097,
+    "Bot": 1966,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "DoS Hulk": 231073,
+    "DoS Slowhttptest": 5499,
+    "DoS slowloris": 5796,
+    "FTP-Patator": 7938,
+    "Heartbleed": 11,
+    "Infiltration": 36,
+    "PortScan": 158930,
+    "SSH-Patator": 5897,
+    "Web Attack - Brute Force": 1507,
+    "Web Attack - Sql Injection": 21,
+    "Web Attack - XSS": 652
+  },
+  "family_counts_raw": {
+    "Benign": 2273097,
+    "Bot": 1966,
+    "BruteForce": 13835,
+    "DDoS": 128027,
+    "DoS": 252661,
+    "Heartbleed": 11,
+    "Infiltration": 36,
+    "PortScan": 158930,
+    "WebAttack": 2180
+  },
+  "rows_after_validity_filter": 2827876,
+  "memory_mb_float32": 825.243537902832,
+  "deduplication": {
+    "rows_in": 2827876,
+    "exact_duplicates_removed": 628872,
+    "conflicting_label_rows_removed": 618,
+    "rows_out": 2198386
+  },
+  "label_counts_clean": {
+    "BENIGN": 1862218,
+    "DoS Hulk": 172688,
+    "DDoS": 128011,
+    "DoS GoldenEye": 10282,
+    "FTP-Patator": 5931,
+    "DoS slowloris": 5372,
+    "DoS Slowhttptest": 5228,
+    "SSH-Patator": 3219,
+    "PortScan": 1850,
+    "Web Attack - Brute Force": 1470,
+    "Bot": 1397,
+    "Web Attack - XSS": 652,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "family_counts_clean": {
+    "Benign": 1862218,
+    "DoS": 193570,
+    "DDoS": 128011,
+    "BruteForce": 9150,
+    "WebAttack": 2143,
+    "PortScan": 1850,
+    "Bot": 1397,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "constant_features_dropped": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "n_features": 68,
+  "rows_train": 1538870,
+  "rows_test": 659516,
+  "rows_train_sample": 392376,
+  "attack_share_train": 0.15291610077524417,
+  "attack_share_test": 0.15291516809296515
+}

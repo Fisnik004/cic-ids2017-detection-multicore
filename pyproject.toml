@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ids-research"
+version = "1.0.0"
+description = "Architecture-aware big data analytics for ML-based network intrusion detection on CIC-IDS2017"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.2", "pandas>=2.2", "pyarrow>=17", "scikit-learn>=1.6", "shap>=0.47",
+  "psutil>=6", "joblib>=1.4", "threadpoolctl>=3.5", "pyyaml>=6",
+  "matplotlib>=3.9", "plotly>=5.24", "streamlit>=1.40", "python-docx>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

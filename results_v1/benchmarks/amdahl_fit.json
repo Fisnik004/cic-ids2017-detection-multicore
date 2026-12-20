@@ -1,0 +1,10 @@
+{
+  "hgb": {
+    "amdahl_f_physical_cores": 0.5633489741107183,
+    "amdahl_f_all_threads": 0.4733484957158079
+  },
+  "rf": {
+    "amdahl_f_physical_cores": 0.7683690958731316,
+    "amdahl_f_all_threads": 0.7535756358155414
+  }
+}

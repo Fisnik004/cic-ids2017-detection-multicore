@@ -1,0 +1,3 @@
+dtype,rows,features,mb
+float64 (pandas default),2198386,68,1140.5200805664062
+float32 (used),2198386,68,570.2600402832031

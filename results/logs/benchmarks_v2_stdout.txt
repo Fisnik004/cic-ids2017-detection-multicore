@@ -1,0 +1,10 @@
+14:44:32 INFO benchmarks: Storage benchmark
+14:49:38 INFO benchmarks: Parallel ingestion benchmark
+14:58:46 INFO benchmarks: Memory bandwidth
+14:58:55 INFO benchmarks: scaling default rf on 100003 rows
+15:10:00 INFO benchmarks: scaling default hgb on 100003 rows
+15:28:33 INFO benchmarks: scaling cache_resident rf on 8009 rows
+15:29:22 INFO benchmarks: scaling cache_resident hgb on 8009 rows
+15:32:50 INFO benchmarks: turbo off: max processor state 99
+15:32:50 INFO benchmarks: scaling turbo_off rf on 100003 rows
+15:47:36 INFO benchmarks: scaling turbo_off hgb on 100003 rows

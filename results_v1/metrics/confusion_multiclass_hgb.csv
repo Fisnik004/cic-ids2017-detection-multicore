@@ -1,0 +1,10 @@
+,Benign,DoS,DDoS,BruteForce,WebAttack,PortScan,Bot,Infiltration,Heartbleed
+Benign,558240,170,5,10,24,4,213,0,0
+DoS,85,57964,0,0,1,21,0,0,0
+DDoS,12,2,38389,0,0,0,0,0,0
+BruteForce,9,0,0,2736,0,0,0,0,0
+WebAttack,15,2,0,0,624,2,0,0,0
+PortScan,3,3,0,0,4,545,0,0,0
+Bot,40,0,0,0,0,0,379,0,0
+Infiltration,4,0,0,0,0,0,0,7,0
+Heartbleed,0,0,0,0,0,0,0,0,3

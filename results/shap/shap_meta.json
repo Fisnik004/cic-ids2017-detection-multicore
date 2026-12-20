@@ -1,0 +1,54 @@
+{
+  "n_explained": 1624,
+  "allocation": "proportional to test family counts, floor 30",
+  "n_proportional_target": 1500,
+  "per_family": {
+    "Benign": 1274,
+    "DoS": 130,
+    "DDoS": 86,
+    "BruteForce": 30,
+    "WebAttack": 30,
+    "Bot": 30,
+    "PortScan": 30,
+    "Infiltration": 11,
+    "Heartbleed": 3
+  },
+  "task": "binary (attack output) and multiclass",
+  "cost_binary_rf": {
+    "seconds": 122.8465770999901,
+    "ms_per_flow": 75.6444440270875,
+    "busy_cores": 0.9555872680477758,
+    "rss_peak_mb": 844.5625,
+    "freq_eff_mhz": 2953.460096705011
+  },
+  "n_groups": 36,
+  "n_multi_member_groups": 14,
+  "seed_stability": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "top10_common_to_all_seeds": 9,
+    "min_pairwise_spearman": 0.9760494463044037,
+    "top5_identical_order": false
+  },
+  "rf_vs_hgb": {
+    "spearman_grouped": 0.8185387986549661,
+    "top10_overlap": 6
+  },
+  "impurity_vs_shap_spearman_features": 0.9636148442272446,
+  "cost_multiclass_rf": {
+    "seconds": 246.53456460032612,
+    "ms_per_flow": 151.80699790660475
+  },
+  "local_alert": {
+    "family": "Bot",
+    "p_attack": 0.924035370502873,
+    "base_value": 0.500049099466583,
+    "sum_shap": 0.4239862710332515,
+    "check_base_plus_sum": 0.9240353704998345
+  }
+}
